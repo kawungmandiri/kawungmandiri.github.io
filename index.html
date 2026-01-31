@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kawung Mandiri - Agribisnis Modern</title>
+    <meta name="description" content="Platform agribisnis modern dengan data panen, produk hasil tani, dan edukasi petani">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <i class="fas fa-seedling"></i>
+                <span>Kawung Mandiri</span>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active">Beranda</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#harvest" class="nav__link">Data Panen</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#products" class="nav__link">Produk</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#education" class="nav__link">Edukasi</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <span class="hero__subtitle">Agribisnis Modern</span>
+                    <h1 class="hero__title">
+                        Pertanian Berkelanjutan untuk 
+                        <span class="gradient-text">Masa Depan</span>
+                    </h1>
+                    <p class="hero__description">
+                        Platform terpadu untuk monitoring data panen, produk hasil tani berkualitas, 
+                        dan edukasi petani modern dengan teknologi terkini.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#products" class="btn btn-primary">
+                            <i class="fas fa-shopping-cart"></i>
+                            Lihat Produk
+                        </a>
+                        <a href="#education" class="btn btn-outline">
+                            <i class="fas fa-book"></i>
+                            Mulai Belajar
+                        </a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="images/hero-agriculture.png" alt="Pertanian Modern">
+                    <div class="hero__stats">
+                        <div class="stat-card">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>2.5+ Ton</h3>
+                            <p>Hasil Panen</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-box"></i>
+                            <h3>50+</h3>
+                            <p>Produk Tersedia</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-users"></i>
+                            <h3>100+</h3>
+                            <p>Petani Mitra</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features section">
+            <div class="container">
+                <div class="features__grid">
+                    <div class="feature-card" data-aos="fade-up">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>100% Organik</h3>
+                        <p>Produk pertanian organik tanpa pestisida kimia berbahaya</p>
+                    </div>
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Kualitas Terjamin</h3>
+                        <p>Standar kualitas tinggi dengan sertifikasi resmi</p>
+                    </div>
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Pengiriman Cepat</h3>
+                        <p>Distribusi efisien untuk menjaga kesegaran produk</p>
+                    </div>
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Dukungan 24/7</h3>
+                        <p>Tim support siap membantu Anda kapan saja</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Harvest Data Section -->
+        <section class="harvest section" id="harvest">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">Monitoring Real-Time</span>
+                    <h2 class="section-title">Data Panen Terkini</h2>
+                    <p class="section-description">
+                        Pantau hasil panen terbaru dari berbagai lahan pertanian kami
+                    </p>
+                </div>
+                
+                <div class="harvest__content">
+                    <div class="harvest__table-wrapper" data-aos="fade-up" data-aos-delay="100">
+                        <table class="harvest__table" id="harvest-table">
+                            <thead>
+                                <tr>
+                                    <th>Tanaman</th>
+                                    <th>Jumlah</th>
+                                    <th>Periode</th>
+                                    <th>Status</th>
+                                    <th>Lokasi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="harvest-data">
+                                <!-- Data will be loaded dynamically -->
+                                <tr>
+                                    <td colspan="5" class="loading">
+                                        <i class="fas fa-spinner fa-spin"></i> Memuat data...
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products section" id="products">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">Produk Berkualitas</span>
+                    <h2 class="section-title">Hasil Tani Pilihan</h2>
+                    <p class="section-description">
+                        Berbagai produk pertanian segar dan berkualitas langsung dari petani
+                    </p>
+                </div>
+                
+                <div class="products__grid" id="products-grid">
+                    <!-- Products will be loaded dynamically -->
+                    <div class="loading-state">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Memuat produk...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education section" id="education">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">Tingkatkan Pengetahuan</span>
+                    <h2 class="section-title">Edukasi Petani Modern</h2>
+                    <p class="section-description">
+                        Artikel, tips, dan panduan untuk meningkatkan produktivitas pertanian
+                    </p>
+                </div>
+                
+                <div class="education__grid" id="education-grid">
+                    <!-- Education content will be loaded dynamically -->
+                    <div class="loading-state">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Memuat konten edukasi...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="contact__container">
+                    <div class="contact__info" data-aos="fade-right">
+                        <h2 class="contact__title">Hubungi Kami</h2>
+                        <p class="contact__description">
+                            Punya pertanyaan atau ingin bekerja sama? Jangan ragu untuk menghubungi kami.
+                        </p>
+                        
+                        <div class="contact__details">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Alamat</h4>
+                                    <p>Jl. Pertanian Modern No. 123<br>Kawung Mandiri, Indonesia</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Telepon</h4>
+                                    <p>+62 812-3456-7890</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>info@kawungmandiri.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__form-wrapper" data-aos="fade-left">
+                        <form class="contact__form" id="contact-form">
+                            <div class="form-group">
+                                <input type="text" class="form-input" placeholder="Nama Lengkap" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" class="form-input" placeholder="Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" class="form-input" placeholder="Nomor Telepon">
+                            </div>
+                            <div class="form-group">
+                                <textarea class="form-input" rows="5" placeholder="Pesan Anda" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i>
+                                Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__container">
+                <div class="footer__column">
+                    <div class="footer__logo">
+                        <i class="fas fa-seedling"></i>
+                        <span>Kawung Mandiri</span>
+                    </div>
+                    <p class="footer__description">
+                        Platform agribisnis modern untuk pertanian berkelanjutan dan kesejahteraan petani Indonesia.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer__column">
+                    <h4 class="footer__title">Menu</h4>
+                    <ul class="footer__links">
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#harvest">Data Panen</a></li>
+                        <li><a href="#products">Produk</a></li>
+                        <li><a href="#education">Edukasi</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__column">
+                    <h4 class="footer__title">Informasi</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Kemitraan</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__column">
+                    <h4 class="footer__title">Newsletter</h4>
+                    <p>Dapatkan update terbaru tentang pertanian modern</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Anda" class="newsletter-input">
+                        <button type="submit" class="newsletter-btn">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2026 Kawung Mandiri Agriculture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

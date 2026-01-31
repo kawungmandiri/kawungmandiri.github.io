@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Kawung Mandiri</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="dashboard-page">
+    <!-- Header -->
+    <header class="admin-header">
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-seedling"></i>
+                <span>Kawung Mandiri Admin</span>
+            </div>
+            <div class="header-actions">
+                <span class="username"><i class="fas fa-user-circle"></i> <span id="admin-username">Admin</span></span>
+                <button id="logout-btn" class="btn-logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    Logout
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <a href="#harvest" class="nav-item active" data-section="harvest">
+                    <i class="fas fa-seedling"></i>
+                    <span>Data Panen</span>
+                </a>
+                <a href="#products" class="nav-item" data-section="products">
+                    <i class="fas fa-box"></i>
+                    <span>Produk</span>
+                </a>
+                <a href="#education" class="nav-item" data-section="education">
+                    <i class="fas fa-book"></i>
+                    <span>Edukasi</span>
+                </a>
+                <a href="/" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Lihat Website</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Harvest Data Section -->
+            <section id="harvest-section" class="content-section active">
+                <div class="section-header">
+                    <h2><i class="fas fa-seedling"></i> Manajemen Data Panen</h2>
+                    <button class="btn-primary" onclick="openAddModal('harvest')">
+                        <i class="fas fa-plus"></i>
+                        Tambah Data
+                    </button>
+                </div>
+                <div class="table-container">
+                    <table class="data-table" id="harvest-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Tanaman</th>
+                                <th>Jumlah</th>
+                                <th>Periode</th>
+                                <th>Status</th>
+                                <th>Lokasi</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="harvest-tbody">
+                            <tr>
+                                <td colspan="7" class="loading">Loading...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Products Section -->
+            <section id="products-section" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-box"></i> Manajemen Produk</h2>
+                    <button class="btn-primary" onclick="openAddModal('products')">
+                        <i class="fas fa-plus"></i>
+                        Tambah Produk
+                    </button>
+                </div>
+                <div class="table-container">
+                    <table class="data-table" id="products-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nama</th>
+                                <th>Kategori</th>
+                                <th>Harga</th>
+                                <th>Stok</th>
+                                <th>Deskripsi</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="products-tbody">
+                            <tr>
+                                <td colspan="7" class="loading">Loading...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section id="education-section" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-book"></i> Manajemen Konten Edukasi</h2>
+                    <button class="btn-primary" onclick="openAddModal('education')">
+                        <i class="fas fa-plus"></i>
+                        Tambah Konten
+                    </button>
+                </div>
+                <div class="table-container">
+                    <table class="data-table" id="education-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Judul</th>
+                                <th>Kategori</th>
+                                <th>Ringkasan</th>
+                                <th>Waktu Baca</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="education-tbody">
+                            <tr>
+                                <td colspan="6" class="loading">Loading...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal for Add/Edit -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Tambah Data</h3>
+                <button class="modal-close" onclick="closeModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="modal-form">
+                <div id="form-fields"></div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-secondary" onclick="closeModal()">Batal</button>
+                    <button type="submit" class="btn-primary" id="submit-btn">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+
+</html>
